@@ -1,0 +1,378 @@
+/* RESPONSIVE CODE */
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: #f2ece4;
+  font-size: 1.8rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  order: 5;
+}
+
+.nav-links {
+  display: flex;
+}
+
+/* TABLET (992px and below) */
+@media (max-width: 992px) {
+  header {
+    height: 20vh;
+    min-height: 15vh;
+    padding: 0.5rem 0;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    padding: 0 1rem;
+    position: relative;
+  }
+
+  .hamburger {
+    display: block;
+    order: 5;
+    width: 10%;
+  }
+
+  .logo {
+    width: 25%;
+    order: 0;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 1rem;
+    font-size: 1.2rem;
+  }
+
+  .searchbar {
+    width: 40%;
+    order: 1;
+    margin: 1rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .searchbar.active {
+    display: flex;
+  }
+
+  .social-links {
+    width: 25%;
+    order: 3;
+  }
+
+  .social-links ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    height: 83vh;
+    order: 4;
+    background-color: #0c1026;
+    padding: 1rem 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+  }
+
+  .nav-links ul li a {
+    display: block;
+    padding: 0.5rem 0;
+    font-size: 1.1rem;
+  }
+
+  /* Hero Section Adjustments */
+  .hero-section {
+    margin-top: 20vh;
+    height: 80vh;
+    padding: 2rem 1rem;
+  }
+
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-section p {
+    width: 90%;
+    margin: 1rem 5%;
+    font-size: 1.2rem;
+  }
+
+  .hero-section .btn {
+    width: 40%;
+    height: auto;
+    padding: 0.8rem 1.5rem;
+  }
+
+  /* Grid Layout Adjustments */
+  .service-container,
+  .trainer-container,
+  .pricing-container,
+  .product-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .service-card,
+  .trainer-card,
+  .price-card,
+  .product-card {
+    max-width: 100%;
+    height: auto;
+    min-height: 400px;
+  }
+
+  .service-card img,
+  .trainer-card img {
+    height: 200px;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+
+  /* Contact Section */
+  .contact-container {
+    width: 80%;
+    height: auto;
+    padding: 1.5rem;
+  }
+
+  /* Footer */
+  .footer-container {
+    flex-direction: column;
+    gap: 2rem;
+    text-align: center;
+    padding: 0 2rem;
+  }
+}
+
+/* MOBILE (576px and below) */
+@media (max-width: 576px) {
+  header {
+    height: 20vh;
+    min-height: 12vh;
+  }
+
+  .logo {
+    font-size: 1rem;
+    width: 25%;
+  }
+
+  .logo span {
+    font-size: 1.1rem;
+  }
+
+  .hamburger {
+    font-size: 1.5rem;
+  }
+
+  .social-links ul {
+    display: none;
+  }
+
+  /* Hero Section */
+  .hero-section {
+    height: 60vh;
+    padding: 1rem;
+  }
+
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+    width: 95%;
+    margin: 1rem 2.5%;
+  }
+
+  .hero-section .btn {
+    width: fit-content;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
+
+  /* Single column layout */
+  .service-container,
+  .trainer-container,
+  .pricing-container,
+  .product-container {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 10px;
+  }
+
+  .service-card,
+  .trainer-card,
+  .price-card,
+  .product-card {
+    max-width: 100%;
+    height: auto;
+    min-height: 350px;
+  }
+
+  .service-card h2,
+  .trainer-card h2,
+  .product-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .service-card p,
+  .trainer-card p,
+  .product-card p {
+    font-size: 1rem;
+  }
+
+  /* Pricing Cards */
+  .price-card {
+    height: auto;
+    padding: 1.5rem;
+  }
+
+  .price-card h1 {
+    font-size: 1.6rem;
+  }
+
+  .price-card .price {
+    font-size: 1.2rem;
+  }
+
+  /* Contact Section */
+  .contact-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .contact-section p {
+    font-size: 1rem;
+    text-align: center;
+    padding: 0 1rem;
+  }
+
+  .contact-container {
+    width: 95%;
+    padding: 1rem;
+    margin: 2vh 0 5vh 0;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+  }
+
+  /* Footer */
+  .footer-about h2 {
+    font-size: 1.4rem;
+  }
+
+  .footer-about p {
+    font-size: 0.9rem;
+    padding: 0 1rem;
+  }
+
+  .footer-container h3 {
+    font-size: 1.2rem;
+  }
+
+  .footer-container a,
+  .footer-container li {
+    font-size: 0.9rem;
+  }
+
+  .footer-bottom {
+    font-size: 0.8rem;
+    padding: 0.8rem;
+    text-align: center;
+  }
+}
+
+/* LARGE SCREENS (1200px and above) */
+@media (min-width: 1200px) {
+  .hamburger {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+  }
+
+  .searchbar {
+    display: flex;
+  }
+
+  .hero-section {
+    height: 85vh;
+  }
+
+  .service-container,
+  .trainer-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+  }
+
+  .pricing-container,
+  .product-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+}
+
+/* EXTRA LARGE SCREENS (1600px+) */
+@media (min-width: 1600px) {
+  .hero-section {
+    height: 90vh;
+  }
+
+  .service-container,
+  .trainer-container {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4rem;
+  }
+
+  .pricing-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+  }
+
+  .product-container {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem;
+  }
+
+  .service-card,
+  .trainer-card,
+  .price-card,
+  .product-card {
+    max-width: 100%;
+  }
+}
+
+/* NAVIGATION TOGGLE FUNCTIONALITY */
+@media (max-width: 992px) {
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #0c1026;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+  }
+
+  .nav-links.active {
+    display: flex;
+    animation: fadeDown 0.3s ease-out;
+  }
+}
